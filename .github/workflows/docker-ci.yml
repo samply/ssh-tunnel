@@ -20,8 +20,7 @@ jobs:
     uses: samply/github-workflows/.github/workflows/docker-ci.yml@main
     with:
       image-name: "samply/ssh-tunnel"
-      # Where to push your images ("dockerhub", "ghcr", "both" or "none")
-      push-to: dockerhub
+      push-to: docker.io
       build-platforms: "linux/amd64"
     # This passes the secrets from calling workflow to the called workflow
     secrets:
