@@ -22,6 +22,8 @@ jobs:
       image-name: "samply/ssh-tunnel"
       # Where to push your images ("auto", "docker.io", "ghcr.io" or "none")
       push-to: docker.io
+      # Nothing goes to GHCR, so there is nothing there to tidy
+      ghcr-retention-policy: keep
       build-platforms: "linux/amd64"
     # This passes the secrets from calling workflow to the called workflow
     secrets:
